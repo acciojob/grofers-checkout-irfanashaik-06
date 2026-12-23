@@ -5,13 +5,12 @@ document.body.appendChild(getSumBtn);
 const getSum = () => {
 //Add your code here
 	
-
-    const prices = document.querySelectorAll(".prices");
+    const prices = document.querySelectorAll(".price");
 
     let total = 0;
 
     prices.forEach((price) => {
-        total = total + Number(price.innerText);
+        total += Number(price.innerText);
     });
 
     const row = document.createElement("tr");
@@ -20,11 +19,9 @@ const getSum = () => {
     cell.innerText = total;
 
     row.appendChild(cell);
-
     document.querySelector("table").appendChild(row);
 };
 
-getSumBtn.addEventListener("click", getSum);
-	
+getSum();
   
 
